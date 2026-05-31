@@ -1,0 +1,15 @@
+# Environnements virtuels
+env/
+__pycache__/
+
+# Fichiers de donnéesconda create --name crypto_bot python=3.10 -y
+*.csv
+*.parquet
+data/
+
+# Variables d'environnement et clés API
+.env
+secret.json
+
+# Fichiers systèmes
+.DS_Store
